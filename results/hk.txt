@@ -1,5 +1,5 @@
-38.246.248.114:443#HKG-Asia Pacific-Hong Kong-22.04MB/s
-27.122.57.64:443#HKG-Asia Pacific-Hong Kong-18.18MB/s
-219.77.54.214:443#HKG-Asia Pacific-Hong Kong-13.20MB/s
-43.161.253.137:443#HKG-Asia Pacific-Hong Kong-7.96MB/s
-122.10.119.222:443#HKG-Asia Pacific-Hong Kong-2.15MB/s
+27.122.57.64:443#Hong Kong-25.79MB/s
+219.77.54.214:443#Hong Kong-4.46MB/s
+206.237.9.25:443#Hong Kong-3.39MB/s
+38.246.248.114:443#Hong Kong-3.27MB/s
+103.118.255.15:443#Hong Kong-2.88MB/s
